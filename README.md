@@ -52,6 +52,6 @@
 ---
 
 ## 📬 ช่องทางการติดต่อ (Connect with me)
-* **💬 Line / Discord:** <ใส่ไอดีของคุณ>
-* **📧 Email:** your.email@example.com
+* **💬 Line / Discord:** <Kittawit>
+* **📧 Email:** Bestkittawit.email@example.com
 * **💼 GitHub:** [github.com/ชื่อUserของคุณ](https://github.com/ชื่อUserของคุณ)
